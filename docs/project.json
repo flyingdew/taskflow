@@ -1,0 +1,8 @@
+{
+  "project_type": "web",
+  "sub_project_type": "",
+  "name": "TaskFlow",
+  "app_slug": "taskflow",
+  "version_description": "Complete kanban task management with drag-and-drop",
+  "preview_type": "pc"
+}

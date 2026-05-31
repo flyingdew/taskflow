@@ -1,0 +1,4 @@
+[2026-05-30 07:08:47] [INFO] ==== setup-project.js =====
+[2026-05-30 07:08:47] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"70989830-8a1f-4198-9dd5-d1f09c0d02a2","transcript_path":"/root/.codebuddy/projects/workspace/70989830-8a1f-4198-9dd5-d1f09c0d02a2.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"skill":"web-implement"},"call_id":"call_5f08150ebe094a23acdcb2ad","tool_use_id":"call_5f08150ebe094a23acdcb2ad","permission_mode":"dontAsk","client":"CLI","version":"2.94.3","generation_id":"b1c3fde0c7c148108e02bd4973a9635c","model":"glm-5.1"}
+[2026-05-30 07:08:47] [INFO] [PPT Setup] skill: web-implement
+[2026-05-30 07:08:47] [INFO] [PPT Setup] 跳过: skill 是 "web-implement"，不是 "ppt-implement"
